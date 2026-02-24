@@ -1,0 +1,22 @@
+.timeline-view-container {
+  background-color: #ffffff;
+  padding: 40px 20px;
+  min-height: 100vh;
+}
+.main-heading {
+  font-family: 'Roboto';
+  text-align: center;
+  font-size: 18px;
+  color: #1e293b;
+  margin-bottom: 6px;
+  font-weight: 500;
+}
+
+.sub-heading {
+  font-family: 'Roboto';
+  text-align: center;
+  font-size: 32px;
+  color: #0967d2;
+  margin-bottom: 40px;
+  font-weight: 700;
+}

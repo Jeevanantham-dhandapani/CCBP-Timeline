@@ -1,0 +1,55 @@
+.course-container {
+  background-color: #ffffff;
+  border-radius: 8px;
+  padding: 20px;
+  width: 100%;
+}
+.course-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.course-title {
+  color: #171f46;
+  font-family: 'Roboto';
+}
+.duration-card {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 8px;
+  margin: 0px;
+}
+.clock-icon {
+  height: 18px;
+  width: 18px;
+  color: #1e293b;
+}
+.course-duration {
+  font-family: 'Roboto';
+  color: #1e293b;
+  font-weight: bold;
+}
+.course-description {
+  font-family: 'Roboto';
+  font-size: 18px;
+  color: #1e293b;
+  margin: 12px 0;
+  line-height: 1.6;
+}
+.course-tags-list-container {
+  list-style-type: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.corse-tag-list {
+  background-color: #e2e8f1;
+  font-family: 'Roboto';
+  color: #3f4245;
+  font-size: 14px;
+  padding: 6px 12px;
+  border-radius: 10px;
+  font-weight: 500;
+}
